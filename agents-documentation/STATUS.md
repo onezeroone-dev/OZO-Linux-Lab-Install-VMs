@@ -40,4 +40,3 @@ None. The plan waits for the human to confirm the scope (open questions).
 - Scope: the AlmaLinux VM only, or the Debian VM too (Debian uses preseed, not kickstart, and has its own way to find a preseed file)?
 - Form: a separate script, or a later option of `ozo-linux-lab-create-vms.ps1`? The human put it in its own repo, which suggests a separate script.
 - Should the `OEMDRV` disk carry a copy of the kickstart (offline, pinned version) or only a tiny kickstart that `%include`s the live HTTPS one?
-- Licence: GPL-2.0 here, GPL-3.0 in ozo-kickstart-library. Intended? Lawra can check whether it matters if files are copied between them.
